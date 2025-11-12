@@ -1,0 +1,52 @@
+MDN Project Team Meeting - August 20, 2025
+Attendees: Ted Lo, Shreya Garg, Gina Yem, Jaemin
+Expected: 4 attendees
+
+Agenda:
+1. Weekly progress updates from everyone
+2. Talk about any issues or blockers
+3. Plan what we're doing next week
+4. Check on last week's action items
+
+Progress Updates:
+
+Ted: I spent most of my time this week working on the game frame prediction module. I got the previous frame conditioning working properly and did some initial testing on the diffusion outputs. The results look pretty good so far.
+
+Shreya: I focused on data preprocessing and integration stuff. I cleaned up the dataset and made sure the frame sequences are aligned correctly. I also set up the input pipeline so it works with Ted's module. Plus I wrote a small script to visualize the generated frames so we can quickly check if the outputs look right.
+
+Gina: I worked on the UI side and some basic visualization components for our showcase. I created a simple interface where we can input a frame and see the predicted output. I also added a progress bar for model inference time.
+
+Jaemin: I helped with testing and documentation. I ran through different test cases and documented the current workflow so new team members can get up to speed faster.
+
+Decisions Made:
+- Decided to add temporal consistency to the model to reduce frame flickering
+- Agreed to implement some preprocessing tricks to handle sudden frame changes  
+- Concluded we should show both raw and smoothed outputs in the demo
+- Approved moving forward with the current diffusion architecture
+- Resolved to meet twice a week during crunch time before the showcase
+
+Action Items:
+- Experiment with temporal consistency loss function (Ted) - Due: next Tuesday
+- Work on preprocessing tweaks for frame normalization (Shreya) - Due: next Wednesday
+- Update UI to show both raw and smoothed outputs (Gina) - Due: next Thursday  
+- Write user guide for the demo interface (Jaemin) - Due: next Friday
+- Push latest model weights to the shared repository (Ted) - Due: tonight
+
+Follow-up on Previous Items:
+- Update on dataset cleaning: Shreya finished this and it's working much better now
+- Progress on UI components: Gina got the basic interface working and it looks clean
+- Status of model training: Ted completed the latest training run and accuracy improved
+
+Current Issues:
+- Frame artifacts when input changes drastically between frames
+- UI shows some flickering that might be distracting during the demo
+- Need better error handling for edge cases in the pipeline
+
+Next Steps:
+- Ted will push the updated model weights tonight
+- Team will test the integration with the new preprocessing pipeline  
+- Schedule a practice run for the showcase presentation
+- Set up the demo environment on the presentation machine
+
+Meeting Wrap-up:
+Good 25-minute meeting with everyone contributing. Clear tasks assigned and no major blockers. Team is on track for the showcase with some minor improvements to make. Everyone knows what they're working on next week.

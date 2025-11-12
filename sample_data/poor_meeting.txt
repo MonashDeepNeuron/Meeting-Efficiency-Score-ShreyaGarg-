@@ -1,0 +1,17 @@
+Team Check-in Meeting - August 15, 2025
+
+People there: Ted, Shreya, Gina
+
+We met up to talk about the project status. Ted mentioned that we might be running behind on some stuff but wasn't really clear on what exactly. Shreya said she's been working on the data pipeline and it's mostly done but there are still some issues she's trying to figure out.
+
+Gina brought up that the UI needs work and there might be some problems with how it integrates with the backend. We talked about this for a while but didn't really come up with a solution.
+
+There was a lot of back and forth about whether we should focus on getting the core functionality working first or if we should try to make everything look good for the demo. Everyone had different ideas about what we should prioritize.
+
+Ted thinks we need to talk to the professor about extending the deadline. Shreya mentioned something about needing more computational resources. Gina said the current design might not work well on mobile devices.
+
+We went around in circles for most of the meeting discussing various options but didn't really settle on anything concrete. The meeting ended up being about 90 minutes which felt really long.
+
+I think someone was supposed to follow up on something but I'm not sure what. Maybe Shreya was going to check on the server issues or Ted was going to look into the model problems.
+
+We should probably meet again next week to see if we can make some actual decisions about what to do.

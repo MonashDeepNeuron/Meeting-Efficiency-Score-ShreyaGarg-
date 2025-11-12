@@ -1,0 +1,32 @@
+Project Planning Meeting - August 18, 2025
+
+Attendees: Ted Lo, Shreya Garg, Gina Yem
+Expected Attendees: 4 (Jaemin had class)
+
+Agenda:
+1. Go over what needs to be done for the demo
+2. Figure out who's doing what
+3. Set some deadlines
+
+Discussion:
+Ted went through the list of features we need for the showcase. The team talked about how long each thing might take and what order we should do them in.
+
+Shreya pointed out that some of the UI work can't really start until the backend stuff is more stable. She's been having trouble testing her changes because the model outputs keep changing.
+
+Gina mentioned that there are some technical issues with the current setup that might cause problems during the actual demo. The frame processing sometimes takes too long and might make the presentation look bad.
+
+Decisions:
+- Agreed to focus on getting the core prediction working smoothly first
+- Decided to save the fancy visualization features for later if we have time
+
+Tasks that need to be done:
+- Someone should clean up the model inference code to make it faster
+- The UI needs better error handling for when things go wrong
+- We should probably test everything on the actual presentation setup
+
+Issues we talked about:
+- The timeline is pretty tight with only two weeks left
+- We need to coordinate better so people aren't working on conflicting things
+- The demo machine setup still needs to be figured out
+
+We decided to meet again in a few days to see how things are going.
